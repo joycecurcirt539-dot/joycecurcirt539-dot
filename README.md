@@ -157,17 +157,17 @@ Open-source Rust network cores (`Tokio`, `rustls`, `ring`, `h2`), Android Telegr
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,kotlin,java,cpp,cs,dotnet&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust,kotlin,java,cpp,cs,dotnet&theme=light" />
-  <img src="https://skillicons.dev/icons?i=rust,kotlin,java,cpp,cs,dotnet&theme=dark" alt="Languages & Frameworks" height="40" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust%2Ckotlin%2Cjava%2Ccpp%2Ccs%2Cdotnet&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust%2Ckotlin%2Cjava%2Ccpp%2Ccs%2Cdotnet&theme=light" />
+  <img src="https://skillicons.dev/icons?i=rust%2Ckotlin%2Cjava%2Ccpp%2Ccs%2Cdotnet&theme=dark" alt="Languages & Frameworks" height="40" />
 </picture>
 
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=androidstudio,visualstudio,cmake,cloudflare,git,githubactions,linux&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=androidstudio,visualstudio,cmake,cloudflare,git,githubactions,linux&theme=light" />
-  <img src="https://skillicons.dev/icons?i=androidstudio,visualstudio,cmake,cloudflare,git,githubactions,linux&theme=dark" alt="Tools & Infrastructure" height="40" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=androidstudio%2Cvisualstudio%2Ccmake%2Ccloudflare%2Cgit%2Cgithubactions%2Clinux&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=androidstudio%2Cvisualstudio%2Ccmake%2Ccloudflare%2Cgit%2Cgithubactions%2Clinux&theme=light" />
+  <img src="https://skillicons.dev/icons?i=androidstudio%2Cvisualstudio%2Ccmake%2Ccloudflare%2Cgit%2Cgithubactions%2Clinux&theme=dark" alt="Tools & Infrastructure" height="40" />
 </picture>
 
 <br/><br/>
