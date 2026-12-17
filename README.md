@@ -4,6 +4,7 @@
 
 <br/><br/>
 
+<a href="https://joycecurcirt539-dot.github.io/Mirrly-TG-Proxy-Web/"><img src="https://img.shields.io/badge/Website-MirrlyDev-0077B6?logo=googlechrome&logoColor=FFFFFF" alt="MirrlyDev Website" /></a>
 <a href="https://t.me/WhyOKyHb"><img src="https://img.shields.io/badge/Telegram-@WhyOKyHb-1E293B?logo=telegram&logoColor=26A5E4" alt="Telegram @WhyOKyHb" /></a>
 <a href="https://github.com/joycecurcirt539-dot?tab=followers"><img src="https://img.shields.io/github/followers/joycecurcirt539-dot?label=Followers&color=1E293B&logo=github&logoColor=E2E8F0" alt="Followers" /></a>
 <a href="https://github.com/joycecurcirt539-dot?tab=repositories"><img src="https://img.shields.io/github/stars/joycecurcirt539-dot?affiliations=OWNER&label=Stars&color=1E293B&logo=github&logoColor=38BDF8" alt="Stars" /></a>
@@ -33,7 +34,7 @@
       <p>
         <a href="https://github.com/joycecurcirt539-dot/Mirrly-TG-Proxy/releases/latest"><strong>Скачать (Releases)</strong></a>
         &nbsp;&middot;&nbsp;
-        <a href="https://joycecurcirt539-dot.github.io/Mirrly-TG-Proxy-Web/">Сайт</a>
+        <a href="https://joycecurcirt539-dot.github.io/Mirrly-TG-Proxy-Web/projects/mirrly-tg-proxy.html">Сайт</a>
         &nbsp;&middot;&nbsp;
         <a href="https://github.com/joycecurcirt539-dot/Mirrly-TG-Proxy">Репозиторий</a>
       </p>
@@ -47,6 +48,8 @@
       <p>Клиент Telegram со встроенным прокси-ядром: работает из коробки без отдельного прокси-приложения. Поддерживает локальную историю правок, офлайн-заметки и Яндекс Карты.</p>
       <p>
         <a href="https://github.com/joycecurcirt539-dot/MirrlyGram/releases"><strong>Скачать (Releases)</strong></a>
+        &nbsp;&middot;&nbsp;
+        <a href="https://joycecurcirt539-dot.github.io/Mirrly-TG-Proxy-Web/projects/mirrlygram.html">Сайт</a>
         &nbsp;&middot;&nbsp;
         <a href="https://github.com/joycecurcirt539-dot/MirrlyGram">Репозиторий</a>
       </p>
@@ -63,6 +66,8 @@
       <p>
         <a href="https://github.com/joycecurcirt539-dot/zapret-mirrly-gui/releases/latest"><strong>Скачать (Releases)</strong></a>
         &nbsp;&middot;&nbsp;
+        <a href="https://joycecurcirt539-dot.github.io/Mirrly-TG-Proxy-Web/projects/zapret-mirrly-gui.html">Сайт</a>
+        &nbsp;&middot;&nbsp;
         <a href="https://github.com/joycecurcirt539-dot/zapret-mirrly-gui">Репозиторий</a>
       </p>
     </td>
@@ -76,7 +81,7 @@
       <p>
         <a href="https://github.com/joycecurcirt539-dot/Mirrly/releases/latest"><strong>Скачать (Releases)</strong></a>
         &nbsp;&middot;&nbsp;
-        <a href="https://joycecurcirt539-dot.github.io/Mirrly/">Сайт</a>
+        <a href="https://joycecurcirt539-dot.github.io/Mirrly-TG-Proxy-Web/projects/mirrly.html">Сайт</a>
         &nbsp;&middot;&nbsp;
         <a href="https://github.com/joycecurcirt539-dot/Mirrly">Репозиторий</a>
       </p>
@@ -100,6 +105,8 @@
       <p>
         <a href="https://github.com/joycecurcirt539-dot/mirrlyengine/releases"><strong>Релиз v1.0.0</strong></a>
         &nbsp;&middot;&nbsp;
+        <a href="https://joycecurcirt539-dot.github.io/Mirrly-TG-Proxy-Web/projects/mirrlyengine.html">Сайт</a>
+        &nbsp;&middot;&nbsp;
         <a href="https://github.com/joycecurcirt539-dot/mirrlyengine">Репозиторий</a>
       </p>
     </td>
@@ -112,6 +119,8 @@
       <p>Изолированный бенчмарк прокси-движков: пропускная способность, задержки <code>p50</code>/<code>p99</code>, CPU/RAM, нагрев и батарея, A/B-дуэли и HTML-отчёты.</p>
       <p>
         <a href="https://github.com/joycecurcirt539-dot/MirrlyBench/releases"><strong>Релиз v1.0.0</strong></a>
+        &nbsp;&middot;&nbsp;
+        <a href="https://joycecurcirt539-dot.github.io/Mirrly-TG-Proxy-Web/projects/mirrlybench.html">Сайт</a>
         &nbsp;&middot;&nbsp;
         <a href="https://github.com/joycecurcirt539-dot/MirrlyBench">Репозиторий</a>
       </p>
