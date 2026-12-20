@@ -81,7 +81,7 @@
       <p>
         <a href="https://github.com/joycecurcirt539-dot/Mirrly/releases/latest"><strong>Скачать (Releases)</strong></a>
         &nbsp;&middot;&nbsp;
-        <a href="https://joycecurcirt539-dot.github.io/Mirrly-TG-Proxy-Web/projects/mirrly.html">Сайт</a>
+        <a href="[https://joycecurcirt539-dot.github.io/Mirrly-TG-Proxy-Web](https://mirrlydev.github.io/Mirrly-TG-Proxy-Web/)/projects/mirrly.html">Сайт</a>
         &nbsp;&middot;&nbsp;
         <a href="https://github.com/joycecurcirt539-dot/Mirrly">Репозиторий</a>
       </p>
